@@ -70,8 +70,9 @@ Other examples of incoming json:
 GET (REST)
 ----------
 
-```GET api/datapoints?name=<name>&freq=<freq>```
-```GET api/datapoints?name=<name>&freq=<freq>&start_date=<start_date>&end_date=<end_date>```
+```
+GET api/datapoints?name=<name>&freq=<freq>
+GET api/datapoints?name=<name>&freq=<freq>&start_date=<start_date>&end_date=<end_date>```
 
 Parameters:
 name – name value to search like name=BRENT
