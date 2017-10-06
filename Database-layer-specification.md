@@ -1,24 +1,10 @@
-To discuss here: <https://github.com/mini-kep/db/issues/5>
-
----------------------
-
-
 Introduction 
 ============
 
 ```mini-kep``` is a small ETL (extract, transform, load) framework for macroeconomic data with public API for the database.
 
-```mini-kep``` makes a pipeline from data sources (static files in internet and public APIs) to own database to user API to 
-user's pandas dataframes. 
+```mini-kep``` organises a pipeline from data sources (static files in internet and public APIs) to own database to user API to user's pandas dataframes. This document describes database layer in between parsers and end-user API:
 
-Scope of this document
-======================
-
-This document describes database layer in between parsers and end-user API:
-
-```
-parsers -> database -> user API
-```
 
 Some requirements 
 =================
